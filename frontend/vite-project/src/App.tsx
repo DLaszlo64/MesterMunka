@@ -12,6 +12,7 @@ function App() {
       <div className='app-wrapper'>
           <header>
             <NavLink to="/" className="brand-logo">Föoldal</NavLink>
+            <img src="./kepek/Logo.png" height="200" width="200" alt="" />
             <nav className='nav-Links'>
                 <NavLink to="/Teams" className={({isActive}) => (isActive? 'nav-item active' : 'nav-item')}>Teams</NavLink>
                 <NavLink to="/Versenyek" className={({isActive}) => (isActive? 'nav-item active' : 'nav-item')}>Versenyek</NavLink>
