@@ -1,4 +1,5 @@
 import { NavLink, Routes, Route } from 'react-router-dom'
+import logo from "./kepek/Logo.png"
 import Fooldal from './pages/Fooldal'
 import Games from './pages/Games'
 import Versenyek from './pages/Versenyek'
@@ -11,8 +12,7 @@ function App() {
     <>
       <div className='app-wrapper'>
           <header>
-            <NavLink to="/" className="brand-logo">Föoldal</NavLink>
-            <img src="./kepek/Logo.png" height="200" width="200" alt="" />
+            <NavLink to="/" className="brand-logo"><img src={logo} height="200" width="200" alt="" /></NavLink>
             <nav className='nav-Links'>
                 <NavLink to="/Teams" className={({isActive}) => (isActive? 'nav-item active' : 'nav-item')}>Teams</NavLink>
                 <NavLink to="/Versenyek" className={({isActive}) => (isActive? 'nav-item active' : 'nav-item')}>Versenyek</NavLink>
