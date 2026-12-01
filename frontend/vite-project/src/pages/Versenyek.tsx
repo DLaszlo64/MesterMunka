@@ -1,8 +1,8 @@
 export default function Versenyek(){
     return(
-        <div className="hero-card">
-            <h1>Karakterek hozzáadása</h1>
-            <p className="hero-desc">Itt tudsz majd új LoL karaktert rögziteni</p>
+        <div className="versenyek-card">
+            <h1>Versenyek</h1>
+            <p className="versenyek-desc">Itt Itt fogod majd láttni a Versenyeket</p>
         </div>
     )
 }
